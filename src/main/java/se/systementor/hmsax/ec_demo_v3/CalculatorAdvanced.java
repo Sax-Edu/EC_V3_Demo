@@ -18,4 +18,7 @@ public class CalculatorAdvanced {
         System.out.println(shout);
     }
 
+    public int multiply(int a, int b) {
+        return a * b;
+    }
 }

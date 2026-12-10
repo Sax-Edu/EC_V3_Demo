@@ -22,5 +22,9 @@ public class CalculatorAdvanced {
         return a * b;
     }
 
+    public String shout2 (String input){
+        return  input.toUpperCase();
+    }
+
     //lkdjlkfölks
 }
